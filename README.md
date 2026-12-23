@@ -6,13 +6,13 @@ I built this assistant for Surf & Flow, an Island Awakening retreat in Sri Lanka
 
 The LLM runs on Groq. The agent uses LangChain `@tool` functions to look up the itinerary or search a small bilingual retreat guide. For guide questions, it retrieves relevant sections using multilingual embeddings and cites the section it used when it can answer.
 
-## Run in Colab
+## How to run
 
-1. Download `Island_Awakening_Retreat_Assistant.ipynb` and open it in Google Colab.
-2. In **Secrets**, add a Groq API key as `GROQ_API_KEY` and enable **Notebook access**.
-3. Upload `island_awakening_demo.py` to `/content` through the Colab **Files** tab.
-4. Run the notebook from top to bottom. The first run downloads the embedding model.
-5. Open the chat output at the bottom and try “What is this retreat about?” or “I opted out of surfing. What's on my schedule at 10:30 on January 23?”
+1. [Open the notebook in Google Colab](https://colab.research.google.com/github/mfaljubeir/awakening-retreat-assistant/blob/main/Island_Awakening_Retreat_Assistant.ipynb).
+2. In Colab, open **Secrets** (🔑). Add your Groq API key as `GROQ_API_KEY` and enable **Notebook access**.
+3. Download [island_awakening_demo.py](./island_awakening_demo.py) from this repository and upload it to `/content` using Colab’s **Files** tab.
+4. Select **Runtime → Run all**. The first run downloads the multilingual embedding model.
+5. Scroll to the bottom to use the **Surf & Flow** chat. Try “What is this retreat about?” or “What’s on my schedule at 10:30 on January 23 if I skip surfing?”
 
 ## Evaluation
 
